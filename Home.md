@@ -1,0 +1,14 @@
+Welcome to the hack-night-ideas wiki! Borrow, steal or improve on these ideas, or form a team to hack, demo or implement them.
+
+### Simpleweb communities and relationships hack night
+
+Bristol, England: Wed 3 May 2016 http://www.meetup.com/simpleweb/events/229987165/
+
+Ideas:
+- Games: 
+- add a multiplayer feature to your favourite open source video game or mobile game
+- make a digital enhancement to your favourite offline game (anything from an on-screen game board to digital die, scoreboard or leaderboard)
+- Location:
+- do something new with 'Find friends' type of tools
+- Genealogy:
+- add a new feature to open source family history software
