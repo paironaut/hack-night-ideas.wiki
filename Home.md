@@ -7,7 +7,7 @@ Bristol, England: Wed 3 May 2016 http://www.meetup.com/simpleweb/events/22998716
 Ideas:
 - Games: 
 - add a multiplayer feature to your favourite open source video game or mobile game
-- make a digital enhancement to your favourite offline game (anything from an on-screen game board to digital die, scoreboard or leaderboard)
+- make a digital enhancement to your favourite offline multiplayer game (anything from an on-screen game board to digital die, scoreboard or leaderboard)
 - Location:
 - do something new with 'Find friends' type of tools
 - Genealogy:
