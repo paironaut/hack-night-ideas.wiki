@@ -1,4 +1,4 @@
-Welcome to the hack-night-ideas wiki! Borrow, steal or improve on these ideas, or form a team to hack, demo or implement them.
+Welcome to the hack-night-ideas wiki! Borrow, steal or improve on these ideas, or form a team to hack, demo or implement them. Edit the ideas, add your own, and meet teammates.
 
 ### Simpleweb communities and relationships hack night
 
