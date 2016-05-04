@@ -14,3 +14,6 @@ Location:
 
 Genealogy:
 - add a new feature to open source family history software
+
+Pets: (important for families and communities too)
+- dog training calendar
