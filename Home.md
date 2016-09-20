@@ -9,6 +9,7 @@ http://www.meetup.com/simpleweb/events/232944742/
 
 - singing chat bots
 - music search chat bot
+- your bank account chat bot
 
 ## Archive
 
