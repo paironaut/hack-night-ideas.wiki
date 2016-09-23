@@ -11,6 +11,14 @@ http://www.meetup.com/simpleweb/events/232944742/
 - music search chat bot
 - your bank account chat bot
 
+#### About you:
+
+What do you want to learn? What skills do you have? What are you looking for in a teammate? Will you be a head-down hacker, pair coder, or just hang out and listen to the talks?
+
+- First name: ...
+
+- First name: ...
+
 ## Archive
 
 ### Simpleweb communities and relationships hack night
