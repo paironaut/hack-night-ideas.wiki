@@ -13,11 +13,11 @@ http://www.meetup.com/simpleweb/events/232944742/
 
 #### About you:
 
-What do you want to learn? What skills do you have? What are you looking for in a teammate? Will you be a head-down hacker, pair coder, or just hang out and listen to the talks?
+What do you want to learn? What skills do you have? What are you looking for in a teammate? Will you be a head-down hacker, a pair coder, or just hang out and listen to the talks? Do you like big teams or small teams, or have you already teamed up?
 
-- First name: ...
+- First name or nickname: ...
 
-- First name: ...
+- First name or nickname: ...
 
 ## Archive
 
